@@ -1,0 +1,15 @@
+# Ignore the Virtual Environment
+.venv/
+env/
+venv/
+
+# Ignore Jupyter Notebook checkpoints (autosaves)
+.ipynb_checkpoints/
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore system files (Mac/Windows)
+.DS_Store
+Thumbs.db
